@@ -1,0 +1,25 @@
+
+Safety Hat Detection Model - Training Summary
+==========================================
+
+Dataset Information:
+- Training samples: 2000
+- Validation samples: 500
+- Test samples: 500
+
+Model Architecture:
+- Base model: EfficientNetB0 (frozen)
+- Custom classification head
+- Total parameters: 4,219,300
+- Trainable parameters: 166,913
+
+Training Results:
+- Training time: 0:06:24.693638
+- Epochs trained: 12
+- Best validation accuracy: 0.7180
+- Final test accuracy: 0.8760
+
+Files Generated:
+- best_safety_hat_model.keras (model file)
+- training_history.pkl (training metrics)
+- test_results.pkl (evaluation results)
